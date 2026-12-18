@@ -28,6 +28,8 @@ JetBot proved the concept; Tim Harness evolved it with hexagonal architecture, t
 </details>
 
 ### Other Projects
+- **[Tim 3D Studio](https://github.com/hongxin/tim-3d-studio)** — An AI-native 3D workbench for DeepSeek Harness: exact rational NURBS, semantic Catmull–Clark/Loop subdivision, and Sculta watertight solids in one live document shared with the chat agent.
+  <img src="https://raw.githubusercontent.com/hongxin/tim-3d-studio/main/docs/screenshots/hero-vessel-dark.png" width="540" alt="Tim 3D Studio — a NURBS vessel on a Sculta base with the live 3D Studio inspector">
 - **[tvision](https://github.com/hongxin/dsh-tvision)** — A character-cell window manager for DeepSeek Harness agents: overlapping windows with drop shadows, a Borland menu bar, a function-key strip, and mouse drag — the Turbo C IDE reborn for the AI-agent era, in your terminal.
   <img src="https://raw.githubusercontent.com/hongxin/dsh-tvision/main/docs/screenshots/tvision.png" width="540" alt="tvision — a Borland-blue character-cell desktop with an agent conversation plus project and task windows">
 - **[Build Your Own X](https://github.com/hongxin/build-your-own-x)** — Single-file HTML projects built from scratch: Tetris (Human/AI), Raycaster Maze, Weather Clock, Data Dashboard, and more

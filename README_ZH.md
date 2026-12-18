@@ -5,6 +5,8 @@
 [浙江大学](https://www.zju.edu.cn/)副教授，研究方向为计算机图形学、可视化与 AI 辅助开发。
 
 ### 正在做的事
+- **[Tim 3D Studio](https://github.com/hongxin/tim-3d-studio)** — 面向 DeepSeek Harness 的 AI 原生三维造型台：精确有理 NURBS、语义化 Catmull–Clark/Loop 细分与 Sculta 水密实体，在对话与浏览器共享的同一份实时文档中建模。
+  <img src="https://raw.githubusercontent.com/hongxin/tim-3d-studio/main/docs/screenshots/hero-vessel-dark.png" width="540" alt="Tim 3D Studio——由 NURBS 花瓶、Sculta 底座与实时 3D 造型台检查器组成的界面">
 - **[JetBot](https://github.com/hongxin/JetBot)** — 浏览器端 AI 编程助手，内置自主工具循环、10 种工具、18项技能，以及力引导宇宙视图。零安装，零部署。
 - **[tvision](https://github.com/hongxin/dsh-tvision)** — 给 DeepSeek Harness 智能体的字符型窗口管理器：带投影的重叠窗口、Borland 菜单栏、功能键提示条、鼠标拖拽——把 Turbo C 时代的 IDE 带回 AI 智能体时代，就跑在你的终端里。
   <img src="https://raw.githubusercontent.com/hongxin/dsh-tvision/main/docs/screenshots/tvision.png" width="540" alt="tvision——Borland 蓝字符桌面：智能体对话与项目、任务窗口">
